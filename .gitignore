@@ -1,0 +1,10 @@
+# Node modules
+netflix-frontend/node_modules/
+netflix-backend/node_modules/
+
+# Build folders
+netflix-frontend/dist/
+netflix-backend/dist/
+
+# Environment
+.env
